@@ -1,0 +1,11 @@
+# OSM Extractor — Python dependencies
+# Install with: pip install -r requirements.txt
+
+osmium          # pyosmium — C++-backed OSM file parsing (fastest Python option)
+requests        # HTTP downloads with streaming
+tqdm            # progress bars during download
+
+# osmium CLI tool must be installed separately via system package manager:
+# Ubuntu/Debian : sudo apt install osmium-tool
+# macOS         : brew install osmium-tool
+# Windows       : Use WSL2 + Ubuntu, then apt install osmium-tool
